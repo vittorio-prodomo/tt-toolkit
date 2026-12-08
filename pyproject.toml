@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "training-toolkit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Modular instance segmentation training toolkit with unified model adapters."
 readme = "README.md"
 license = "MIT"
@@ -97,7 +97,7 @@ explicit = true
 rfdetr = { git = "https://github.com/vittorio-prodomo/rf-detr", rev = "6b5388baa4926e706bb132e5ec1a51d4177c5943" }
 ultralytics = { git = "https://github.com/vittorio-prodomo/ultralytics", rev = "d5daaea9f533eb29d95344786defe59078e088d4" }
 sahi = { git = "https://github.com/vittorio-prodomo/sahi", rev = "d7f191e592d214f72862bea07cff13a73f339d17" }
-fiftyone = { git = "https://github.com/vittorio-prodomo/fiftyone", rev = "dcb24fac0a297e83624425f92aef36a5c62de04e" }
+fiftyone = { git = "https://github.com/vittorio-prodomo/fiftyone", rev = "2719b229f4a881efb5003d6cfbf9af601ac95237" }
 voxel51-eta = { git = "https://github.com/vittorio-prodomo/eta", rev = "46eb981821a1d36dd5c17efd74afc0949c631c10" }
 fiftyone-brain = { git = "https://github.com/vittorio-prodomo/fiftyone-brain", rev = "f49cac2b2e379d7d1f644f98e43967a30c408885" }
 torch = { index = "pytorch-cu128" }

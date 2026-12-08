@@ -144,7 +144,7 @@ def train(
 
     # Logging
     setup_logging(run_dir=run_dir, log_to_file=config.log_to_file)
-    logger.info("[bold]Training Toolkit v0.1.0[/bold]", extra={"markup": True})
+    logger.info("[bold]Training Toolkit v0.1.1[/bold]", extra={"markup": True})
 
     # Seed
     if config.seed is not None:

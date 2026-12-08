@@ -1259,7 +1259,7 @@ wheels = [
 [[package]]
 name = "fiftyone"
 version = "1.23.0"
-source = { git = "https://github.com/vittorio-prodomo/fiftyone?rev=dcb24fac0a297e83624425f92aef36a5c62de04e#dcb24fac0a297e83624425f92aef36a5c62de04e" }
+source = { git = "https://github.com/vittorio-prodomo/fiftyone?rev=2719b229f4a881efb5003d6cfbf9af601ac95237#2719b229f4a881efb5003d6cfbf9af601ac95237" }
 dependencies = [
     { name = "aiofiles" },
     { name = "argcomplete" },
@@ -5725,7 +5725,7 @@ wheels = [
 
 [[package]]
 name = "training-toolkit"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "albumentations" },
@@ -5819,7 +5819,7 @@ requires-dist = [
     { name = "albumentations", specifier = ">=1.4" },
     { name = "cuda-bindings", marker = "extra == 'tensorrt'" },
     { name = "faster-coco-eval", specifier = ">=1.6" },
-    { name = "fiftyone", marker = "extra == 'fiftyone'", git = "https://github.com/vittorio-prodomo/fiftyone?rev=dcb24fac0a297e83624425f92aef36a5c62de04e" },
+    { name = "fiftyone", marker = "extra == 'fiftyone'", git = "https://github.com/vittorio-prodomo/fiftyone?rev=2719b229f4a881efb5003d6cfbf9af601ac95237" },
     { name = "fiftyone-brain", marker = "extra == 'fiftyone'", git = "https://github.com/vittorio-prodomo/fiftyone-brain?rev=f49cac2b2e379d7d1f644f98e43967a30c408885" },
     { name = "matplotlib", specifier = ">=3.5" },
     { name = "mlflow", marker = "extra == 'mlflow'", specifier = ">=2.0" },
